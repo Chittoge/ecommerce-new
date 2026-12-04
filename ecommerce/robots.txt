@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Pasarika adalah situs demo statis.

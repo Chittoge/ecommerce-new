@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favorit Saya — Pasarika</title>
+  <meta name="description" content="Simpan dan kelola produk favorit kamu di Pasarika.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/commerce.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="favorites">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-head">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a><span class="sep">/</span><span>Favorit</span>
+        </nav>
+        <h1 class="page-title">Favorit Saya</h1>
+        <p class="page-desc">Produk yang kamu simpan untuk dilihat nanti.</p>
+      </div>
+
+      <div id="fav-root"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <div class="toast-root" id="toast-root" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/illus.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/favorit.js"></script>
+</body>
+</html>

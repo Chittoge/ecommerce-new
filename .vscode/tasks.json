@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Serve Ecommerce Locally",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"http.server",
+				"8080",
+				"--bind",
+				"127.0.0.1",
+				"--directory",
+				"C:\\Tugas Ecommerce\\ecommerce"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
